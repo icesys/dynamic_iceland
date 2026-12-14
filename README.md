@@ -40,5 +40,3 @@ Copyright (C) 2026 ice
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
 License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
 version. See LICENSE.
-
-Thanks to the Dynamic Island and Dynamic Music Pill extensions for the inspiration.
